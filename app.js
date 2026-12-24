@@ -444,10 +444,10 @@
       );
 
       if (mailtoLaunch) {
-        mailtoLaunch.href = `mailto:sales@dravyadhara.com?subject=${subject}&body=${body}`;
+        mailtoLaunch.href = `mailto:trade@dravyadhara.com?subject=${subject}&body=${body}`;
       }
       if (successSummary) {
-        successSummary.textContent = `Reference ${refCode} prepared for ${category}. Click below to send this draft from your email client to sales@dravyadhara.com.`;
+        successSummary.textContent = `Reference ${refCode} prepared for ${category}. Click below to send this draft from your email client to trade@dravyadhara.com.`;
       }
       form.hidden = true;
       formSuccess.hidden = false;

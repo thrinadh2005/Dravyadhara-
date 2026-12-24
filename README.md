@@ -8,6 +8,7 @@ Official company website for **Dravya Dhara Food Stuff Trading L.L.C** (`dravyad
 - **Register No.:** `2943724`
 - **Address:** Office No. 903-04, Property of His Excellency Saeed Mohammed Saeed Al Kindi, Naif, Dubai, UAE
 - **P.O. Box:** `118-885`
+- **Email:** `trade@dravyadhara.com`
 - **Domain:** `dravyadhara.com`
 
 ## Site Structure
