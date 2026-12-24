@@ -954,9 +954,49 @@ body.is-ready .hero-stage.stagger-in { animation-delay: 440ms; }
   50% { transform: scale(1.65); opacity: 0.25; }
 }
 
-/* Extended stagger delays for 6 commodity cards */
-.reveal-stagger.is-visible > *:nth-child(5) { transition-delay: 320ms; }
-.reveal-stagger.is-visible > *:nth-child(6) { transition-delay: 390ms; }
+/* Extended stagger delays for commodity grid */
+.reveal-stagger.is-visible > *:nth-child(5) { transition-delay: 290ms; }
+.reveal-stagger.is-visible > *:nth-child(6) { transition-delay: 340ms; }
+.reveal-stagger.is-visible > *:nth-child(7) { transition-delay: 390ms; }
+.reveal-stagger.is-visible > *:nth-child(8) { transition-delay: 440ms; }
+.reveal-stagger.is-visible > *:nth-child(9) { transition-delay: 490ms; }
+.reveal-stagger.is-visible > *:nth-child(10) { transition-delay: 540ms; }
+.reveal-stagger.is-visible > *:nth-child(11) { transition-delay: 590ms; }
+
+/* Active DET activities checklist */
+.activity-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.activity-list li {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 10px 14px;
+  border-radius: var(--r-sm);
+  border: 1px solid var(--border);
+  background: var(--bg);
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--ink);
+  transition: transform 240ms var(--ease-spring), border-color 180ms var(--ease), background 180ms var(--ease);
+}
+
+.activity-list li:hover {
+  transform: translateX(4px);
+  border-color: var(--border-strong);
+  background: var(--surface);
+}
+
+.activity-list .status-dot {
+  flex-shrink: 0;
+  animation: none;
+}
 
 /* License toolbar */
 .ledger-toolbar {
