@@ -1,17 +1,17 @@
-# React + Vite
+# Dravya Dhara Food Stuff Trading L.L.C
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Official company website for **Dravya Dhara Food Stuff Trading L.L.C** (`dravyadhara.com`), a Dubai DET-licensed foodstuff trading company based in Naif, Dubai, UAE.
 
-Currently, two official plugins are available:
+## Company Details
+- **Entity:** Dravya Dhara Food Stuff Trading L.L.C (`درافيا دهارا لتجارة المواد الغذائية ش.ذ.م.م`)
+- **Commercial License No.:** `1660918`
+- **Register No.:** `2943724`
+- **Address:** Office No. 903-04, Property of His Excellency Saeed Mohammed Saeed Al Kindi, Naif, Dubai, UAE
+- **P.O. Box:** `118-885`
+- **Domain:** `dravyadhara.com`
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# Vgsolutions
+## Site Structure
+- `index.html` — Main responsive website
+- `styles.css` — Styling, layout, and motion
+- `app.js` — Navigation, filtering, copy-to-clipboard, and inquiry form
+- `assets/` — Editorial photography

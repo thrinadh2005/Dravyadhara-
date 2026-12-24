@@ -1,22 +1,763 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="apple-touch-icon" href="/icon-192.png" />
-    <link rel="manifest" href="/manifest.json" />
-    <meta name="theme-color" content="#0B2B5E" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>VG SmartFile Solutions | Tax & Business Consultant</title>
-    <meta name="description" content="Professional Financial & Compliance Consultant. Specializing in ITR Filing, GST Returns, and Business Registrations." />
-    
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Inter:wght@400;500;600&family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dravya Dhara Food Stuff Trading L.L.C — Dubai, UAE</title>
+  <meta
+    name="description"
+    content="Dravya Dhara Food Stuff Trading L.L.C (DET License #1660918), based in Naif, Dubai, UAE. Licensed foodstuff trading company specializing in rice, spices, pulses, dry fruits, edible oils, and pantry staples."
+  />
+  <meta name="theme-color" content="#1D3B2F" />
+
+  <!-- Editorial & Technical Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=JetBrains+Mono:wght@400;500&family=Noto+Naskh+Arabic:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Hairline (Pose to Pose) -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Custom Magnetic Cursor Halo (Appeal - desktop only) -->
+  <div class="cursor-halo" id="cursorHalo" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+  <!-- Fast Editorial Reveal Veil (Slow In & Slow Out) -->
+  <div class="intro-veil" id="introVeil" aria-hidden="true">
+    <div class="intro-veil__inner">
+      <svg class="intro-veil__mark" viewBox="0 0 48 48" fill="none">
+        <path d="M24 4L41 14V34L24 44L7 34V14L24 4Z" stroke="currentColor" stroke-width="1.5" />
+        <path d="M24 12C19 17 17 22 17 27C17 31 20 34 24 34C28 34 31 31 31 27C31 22 29 17 24 12Z" stroke="#C28324" stroke-width="1.5" />
+        <path d="M24 16V34" stroke="#C28324" stroke-width="1.5" stroke-linecap="round" />
+      </svg>
+      <span class="intro-veil__name">Dravya Dhara</span>
+      <span class="intro-veil__meta">Dubai · DET #1660918</span>
+    </div>
+  </div>
+
+  <!-- Header Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand magnetic" data-magnetic="0.22" aria-label="Dravya Dhara Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none">
+            <path d="M18 2L32 10V26L18 34L4 26V10L18 2Z" stroke="currentColor" stroke-width="1.4" />
+            <path d="M18 8.5C14.2 12.6 12.5 16.5 12.5 20.2C12.5 23.4 15 26 18 26C21 26 23.5 23.4 23.5 20.2C23.5 16.5 21.8 12.6 18 8.5Z" stroke="var(--accent-gold)" stroke-width="1.4" />
+            <path d="M18 12.5V26" stroke="var(--accent-gold)" stroke-width="1.4" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Dravya Dhara</strong>
+          <small>Food Stuff Trading L.L.C</small>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#commodities" class="nav-link">Commodities</a>
+        <a href="#credentials" class="nav-link">License</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="dubai-clock" id="dubaiClock" title="Current local time in Dubai (GST, UTC+4)">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>DXB --:--</span>
+        </span>
+        <a href="#contact" class="btn btn-primary btn-sm magnetic anim-squash" data-magnetic="0.26">
+          <span>Trade inquiry</span>
+          <svg viewBox="0 0 16 16" fill="none" class="icon-sm"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO SECTION -->
+    <section class="hero" aria-labelledby="heroHeading">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          src="assets/hero-spices.jpg"
+          alt=""
+          class="hero-media__img"
+          id="heroBgImg"
+          loading="eager"
+          decoding="async"
+        />
+        <div class="hero-media__scrim"></div>
+      </div>
+
+      <!-- Straight-Ahead Generative Canvas Particles -->
+      <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-arabic stagger-in" lang="ar" dir="rtl">
+            درافيا دهارا لتجارة المواد الغذائية ش.ذ.م.م
+          </div>
+
+          <h1 class="hero-title" id="heroHeading">
+            <span class="word-mask"><span class="word-rise">Quality</span></span>
+            <span class="word-mask"><span class="word-rise">foodstuff</span></span>
+            <span class="word-mask"><span class="word-rise">trading,</span></span>
+            <span class="word-mask"><span class="word-rise">rooted</span></span>
+            <span class="word-mask"><span class="word-rise">in</span></span>
+            <span class="word-mask"><span class="word-rise accent-ink">Dubai</span></span>
+          </h1>
+
+          <p class="hero-lead stagger-in">
+            Dravya Dhara Food Stuff Trading L.L.C is a Dubai DET-licensed trading house in Naif, built to source and supply dependable grains, spices, pulses, and dry commodities across the UAE and regional trade corridors.
+          </p>
+
+          <div class="hero-actions stagger-in">
+            <a href="#contact" class="btn btn-primary btn-lg magnetic anim-anticipation anim-squash" data-magnetic="0.32">
+              <span>Request a quote</span>
+              <svg viewBox="0 0 18 18" fill="none" class="icon-md"><path d="M3.5 9h11M10.5 4.5L15 9l-4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a href="#credentials" class="btn btn-ghost btn-lg magnetic anim-squash" data-magnetic="0.24">
+              <span>Verify license</span>
+            </a>
+          </div>
+
+          <div class="hero-meta stagger-in">
+            <div class="meta-item">
+              <span class="meta-label">Commercial license</span>
+              <button class="meta-value copy-btn" data-copy="1660918" title="Copy License Number">
+                <span>1660918</span>
+                <svg viewBox="0 0 16 16" fill="none" class="icon-xs"><rect x="5.5" y="5.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.3"/><path d="M10.5 5.5V4a1.5 1.5 0 0 0-1.5-1.5H4A1.5 1.5 0 0 0 2.5 4v5A1.5 1.5 0 0 0 4 10.5h1.5" stroke="currentColor" stroke-width="1.3"/></svg>
+              </button>
+            </div>
+            <div class="meta-sep" aria-hidden="true"></div>
+            <div class="meta-item">
+              <span class="meta-label">Register number</span>
+              <button class="meta-value copy-btn" data-copy="2943724" title="Copy Register Number">
+                <span>2943724</span>
+                <svg viewBox="0 0 16 16" fill="none" class="icon-xs"><rect x="5.5" y="5.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.3"/><path d="M10.5 5.5V4a1.5 1.5 0 0 0-1.5-1.5H4A1.5 1.5 0 0 0 2.5 4v5A1.5 1.5 0 0 0 4 10.5h1.5" stroke="currentColor" stroke-width="1.3"/></svg>
+              </button>
+            </div>
+            <div class="meta-sep" aria-hidden="true"></div>
+            <div class="meta-item">
+              <span class="meta-label">Office location</span>
+              <span class="meta-value">Naif, Dubai · P.O. Box 118-885</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Right Moment: 3D Solid Drawing License Certificate -->
+        <div class="hero-stage stagger-in">
+          <div class="tilt-card" id="heroLicenseCard" data-tilt="14">
+            <div class="tilt-card__glare" aria-hidden="true"></div>
+            <div class="cert-card">
+              <div class="cert-card__top">
+                <div class="cert-seal" aria-hidden="true">
+                  <svg viewBox="0 0 36 36" fill="none">
+                    <circle cx="18" cy="18" r="16" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 2"/>
+                    <path d="M18 8L26.6 13V23L18 28L9.4 23V13L18 8Z" stroke="var(--accent-gold)" stroke-width="1.4"/>
+                    <path d="M14 18.5L17 21.5L22.5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <div class="cert-authority">
+                  <span>Dubai Department of Economy and Tourism</span>
+                  <strong>Commercial License</strong>
+                </div>
+                <span class="cert-badge">Active</span>
+              </div>
+
+              <div class="cert-card__body">
+                <div class="cert-entity">DRAVYA DHARA FOOD STUFF TRADING L.L.C</div>
+                <div class="cert-arabic" lang="ar" dir="rtl">درافيا دهارا لتجارة المواد الغذائية ش.ذ.م.م</div>
+
+                <div class="cert-grid">
+                  <div>
+                    <span class="cert-label">License no</span>
+                    <span class="cert-val mono">1660918</span>
+                  </div>
+                  <div>
+                    <span class="cert-label">Register no</span>
+                    <span class="cert-val mono">2943724</span>
+                  </div>
+                  <div>
+                    <span class="cert-label">Issue date</span>
+                    <span class="cert-val mono">20/12/2026</span>
+                  </div>
+                  <div>
+                    <span class="cert-label">Expiry date</span>
+                    <span class="cert-val mono">19/12/2027</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="cert-card__footer">
+                <span class="cert-foot-addr">Office 903-04 · Naif, Dubai, UAE</span>
+                <span class="cert-foot-domain mono">dravyadhara.com</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subtle Scroll Cue -->
+      <a href="#about" class="scroll-cue" aria-label="Scroll to about section">
+        <span class="scroll-cue__line"></span>
+        <span>Scroll</span>
+      </a>
+    </section>
+
+    <!-- KINETIC MARQUEE TICKER (Timing + Appeal) -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Dravya Dhara Food Stuff Trading L.L.C</span>
+        <span class="ticker-dot"></span>
+        <span>DET License #1660918</span>
+        <span class="ticker-dot"></span>
+        <span>Register #2943724</span>
+        <span class="ticker-dot"></span>
+        <span>Naif, Dubai, UAE</span>
+        <span class="ticker-dot"></span>
+        <span>P.O. Box 118-885</span>
+        <span class="ticker-dot"></span>
+        <span>Grains &amp; Basmati Rice</span>
+        <span class="ticker-dot"></span>
+        <span>Whole Spices &amp; Herbs</span>
+        <span class="ticker-dot"></span>
+        <span>Pulses &amp; Lentils</span>
+        <span class="ticker-dot"></span>
+        <span>Dry Fruits &amp; Nuts</span>
+        <span class="ticker-dot"></span>
+        <span>Dravya Dhara Food Stuff Trading L.L.C</span>
+        <span class="ticker-dot"></span>
+        <span>DET License #1660918</span>
+        <span class="ticker-dot"></span>
+        <span>Register #2943724</span>
+        <span class="ticker-dot"></span>
+        <span>Naif, Dubai, UAE</span>
+        <span class="ticker-dot"></span>
+        <span>P.O. Box 118-885</span>
+        <span class="ticker-dot"></span>
+        <span>Grains &amp; Basmati Rice</span>
+        <span class="ticker-dot"></span>
+        <span>Whole Spices &amp; Herbs</span>
+        <span class="ticker-dot"></span>
+        <span>Pulses &amp; Lentils</span>
+        <span class="ticker-dot"></span>
+        <span>Dry Fruits &amp; Nuts</span>
+        <span class="ticker-dot"></span>
+      </div>
+    </div>
+
+    <!-- ABOUT & INDIA-DUBAI TRADE ROUTE (Pose to Pose + Arc) -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-head reveal" data-reveal="up">
+          <span class="eyebrow">Company profile</span>
+          <h2 class="section-title">Positioned at the crossroads of South Asian harvests and Gulf trade</h2>
+          <p class="section-sub">
+            Incorporated in Dubai as a Limited Liability Company under the Department of Economy and Tourism, Dravya Dhara bridges trusted agricultural origins with Naif's established wholesale commercial district.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Left: Editorial Trade Goods Visual -->
+          <div class="about-visual reveal" data-reveal="left">
+            <div class="editorial-frame">
+              <img
+                src="assets/dubai-trade-goods.jpg"
+                alt="Curated foodstuff commodities including lentils, spices, chickpeas, cinnamon, and dates arranged in stoneware bowls and linen sacks"
+                class="editorial-frame__img"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="editorial-caption">
+                <span class="mono">Naif District · Dubai</span>
+                <span>Wholesale foodstuff sourcing &amp; distribution</span>
+              </div>
+            </div>
+
+            <!-- Interactive India -> Dubai Curved Arc Route Card -->
+            <div class="route-card" id="routeCard">
+              <div class="route-card__head">
+                <span class="route-card__title">India to Dubai trade corridor</span>
+                <span class="route-card__meta">Direct sourcing link</span>
+              </div>
+              <svg class="route-svg" id="routeSvg" viewBox="0 0 460 150" fill="none" aria-label="Curved trade route arc between India and Dubai">
+                <defs>
+                  <linearGradient id="routeGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#1D3B2F" />
+                    <stop offset="55%" stop-color="#B87A1E" />
+                    <stop offset="100%" stop-color="#1D3B2F" />
+                  </linearGradient>
+                </defs>
+                <!-- Subtle latitude grid -->
+                <path d="M16 40H444M16 80H444M16 120H444" stroke="rgba(25,22,18,0.06)" stroke-dasharray="3 4"/>
+                <!-- Background guide arc -->
+                <path id="routeBasePath" d="M58 112 Q 230 -8 402 92" stroke="rgba(25,22,18,0.14)" stroke-width="1.5" stroke-dasharray="5 5"/>
+                <!-- Animated scroll-linked arc -->
+                <path id="routeActivePath" d="M58 112 Q 230 -8 402 92" stroke="url(#routeGrad)" stroke-width="2.5" stroke-linecap="round"/>
+                <!-- Moving cargo dot along arc -->
+                <g id="routeCargo" transform="translate(58, 112)">
+                  <circle r="11" fill="rgba(184,122,30,0.18)" />
+                  <circle r="5" fill="#B87A1E" stroke="#FFFFFF" stroke-width="2" />
+                </g>
+                <!-- Origin pin -->
+                <circle cx="58" cy="112" r="5" fill="#1D3B2F" />
+                <text x="58" y="136" text-anchor="middle" class="route-svg__label">India</text>
+                <!-- Destination pin -->
+                <circle cx="402" cy="92" r="6" fill="#1D3B2F" />
+                <circle cx="402" cy="92" r="10" stroke="#1D3B2F" stroke-opacity="0.28" stroke-width="1.5" />
+                <text x="402" y="118" text-anchor="middle" class="route-svg__label">Dubai, UAE</text>
+                <text x="230" y="34" text-anchor="middle" class="route-svg__meta">Arabian Sea trade arc</text>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Right: Key Factual Stats & Pillars -->
+          <div class="about-details">
+            <div class="kpi-grid reveal-stagger">
+              <div class="kpi-card">
+                <span class="kpi-label">Legal structure</span>
+                <span class="kpi-num">LLC</span>
+                <span class="kpi-note">Dubai DET registered</span>
+              </div>
+              <div class="kpi-card">
+                <span class="kpi-label">License valid thru</span>
+                <span class="kpi-num mono counter-num" data-target="2027" data-start="2020">2027</span>
+                <span class="kpi-note">Expiry 19/12/2027</span>
+              </div>
+              <div class="kpi-card">
+                <span class="kpi-label">Trade managers</span>
+                <span class="kpi-num mono counter-num" data-target="2" data-start="0">2</span>
+                <span class="kpi-note">Licensed leadership</span>
+              </div>
+              <div class="kpi-card">
+                <span class="kpi-label">Dubai district</span>
+                <span class="kpi-num">Naif</span>
+                <span class="kpi-note">Office 903-04 · P.O. 118-885</span>
+              </div>
+            </div>
+
+            <div class="principles-list reveal-stagger">
+              <article class="principle-row">
+                <span class="principle-idx mono">01</span>
+                <div>
+                  <h3>Transparent licensing &amp; documentation</h3>
+                  <p>Every commercial interaction is backed by verifiable Dubai DET records, clear entity details, and structured trade paperwork for buyers, suppliers, and financial institutions.</p>
+                </div>
+              </article>
+              <article class="principle-row">
+                <span class="principle-idx mono">02</span>
+                <div>
+                  <h3>Origin-first sourcing standards</h3>
+                  <p>Focused on dependable grade selection across staple foodstuff categories — prioritizing cleanliness, moisture control, consistent packaging, and honest commercial terms.</p>
+                </div>
+              </article>
+              <article class="principle-row">
+                <span class="principle-idx mono">03</span>
+                <div>
+                  <h3>Built for Dubai &amp; GCC commerce</h3>
+                  <p>Operating from Naif — one of Dubai's most active commercial hubs — to support inquiries from wholesalers, hospitality buyers, retailers, and regional export partners.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMMODITIES SHOWCASE (Staging + Secondary Action + Follow Through) -->
+    <section class="section commodities-section" id="commodities">
+      <div class="container">
+        <div class="section-head-split reveal" data-reveal="up">
+          <div>
+            <span class="eyebrow">Trading categories</span>
+            <h2 class="section-title">Core foodstuff lines</h2>
+          </div>
+          <p class="section-sub-right">
+            Representative categories covered under Dravya Dhara's commercial trading scope. Availability, grades, and pack sizes are confirmed per inquiry.
+          </p>
+        </div>
+
+        <!-- Animated Filter Bar (Squash & Stretch + Timing) -->
+        <div class="filter-bar" role="tablist" aria-label="Filter commodity categories">
+          <div class="filter-indicator" id="filterIndicator" aria-hidden="true"></div>
+          <button class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All categories</button>
+          <button class="filter-btn" data-filter="grains" role="tab" aria-selected="false">Grains &amp; rice</button>
+          <button class="filter-btn" data-filter="spices" role="tab" aria-selected="false">Spices &amp; herbs</button>
+          <button class="filter-btn" data-filter="pantry" role="tab" aria-selected="false">Pulses &amp; dry goods</button>
+        </div>
+
+        <!-- Staging Card Grid -->
+        <div class="commodity-grid" id="commodityGrid">
+          <article class="commodity-card" data-category="grains">
+            <div class="commodity-card__top">
+              <span class="commodity-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 21V9M12 13c-3.5 0-6-2.5-6-6 3.5 0 6 2.5 6 6zm0-3c3.5 0 6-2.5 6-6-3.5 0-6 2.5-6 6zm0 7c-3 0-5.5-2-5.5-5 3 0 5.5 2 5.5 5zm0 0c3 0 5.5-2 5.5-5-3 0-5.5 2-5.5 5z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="commodity-idx mono">01</span>
+            </div>
+            <h3>Basmati &amp; specialty rice</h3>
+            <p>Long-grain aged basmati, parboiled (sella), steam, and regional non-basmati rice varieties packed in 5 kg to 50 kg trade bags.</p>
+            <div class="commodity-card__foot">
+              <span class="commodity-tag">Bulk &amp; retail packs</span>
+              <span class="commodity-arrow" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+            <div class="commodity-card__bar" aria-hidden="true"></div>
+          </article>
+
+          <article class="commodity-card" data-category="spices">
+            <div class="commodity-card__top">
+              <span class="commodity-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 3l2.1 5.9L20 11l-5.9 2.1L12 19l-2.1-5.9L4 11l5.9-2.1L12 3z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="commodity-idx mono">02</span>
+            </div>
+            <h3>Whole spices &amp; aromatics</h3>
+            <p>Green cardamom, black pepper, turmeric fingers, cloves, cinnamon, cumin, coriander seed, red chilies, and star anise.</p>
+            <div class="commodity-card__foot">
+              <span class="commodity-tag">Origin-graded lots</span>
+              <span class="commodity-arrow" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+            <div class="commodity-card__bar" aria-hidden="true"></div>
+          </article>
+
+          <article class="commodity-card" data-category="pantry">
+            <div class="commodity-card__top">
+              <span class="commodity-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><ellipse cx="9" cy="14" rx="5" ry="4" stroke="currentColor" stroke-width="1.5"/><ellipse cx="15" cy="10" rx="5" ry="4" stroke="currentColor" stroke-width="1.5"/></svg>
+              </span>
+              <span class="commodity-idx mono">03</span>
+            </div>
+            <h3>Pulses, lentils &amp; beans</h3>
+            <p>Yellow &amp; red lentils, chickpeas (kabuli and desi), moong, urad, toor dal, and kidney beans for wholesale foodservice supply.</p>
+            <div class="commodity-card__foot">
+              <span class="commodity-tag">Sorted &amp; cleaned</span>
+              <span class="commodity-arrow" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+            <div class="commodity-card__bar" aria-hidden="true"></div>
+          </article>
+
+          <article class="commodity-card" data-category="pantry">
+            <div class="commodity-card__top">
+              <span class="commodity-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 4c-4 0-7 3.5-7 8s3 8 7 8 7-3.5 7-8-3-8-7-8z" stroke="currentColor" stroke-width="1.5"/><path d="M12 4c-1.8 2.5-1.8 13.5 0 16" stroke="currentColor" stroke-width="1.5"/></svg>
+              </span>
+              <span class="commodity-idx mono">04</span>
+            </div>
+            <h3>Dry fruits, dates &amp; nuts</h3>
+            <p>Cashews, almonds, raisins, pistachios, dried apricots, and regional date assortments prepared for trade and gifting packs.</p>
+            <div class="commodity-card__foot">
+              <span class="commodity-tag">Seasonal selection</span>
+              <span class="commodity-arrow" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+            <div class="commodity-card__bar" aria-hidden="true"></div>
+          </article>
+
+          <article class="commodity-card" data-category="grains">
+            <div class="commodity-card__top">
+              <span class="commodity-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><rect x="4" y="6" width="16" height="12" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M8 10h8M8 14h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </span>
+              <span class="commodity-idx mono">05</span>
+            </div>
+            <h3>Flours, grains &amp; cereals</h3>
+            <p>Wheat flour (atta), semolina, millets, maize, chickpea flour (besan), and dry cereal commodities for bakery and retail trade.</p>
+            <div class="commodity-card__foot">
+              <span class="commodity-tag">Custom bag weights</span>
+              <span class="commodity-arrow" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+            <div class="commodity-card__bar" aria-hidden="true"></div>
+          </article>
+
+          <article class="commodity-card" data-category="spices">
+            <div class="commodity-card__top">
+              <span class="commodity-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 3s6 6.2 6 10.5a6 6 0 1 1-12 0C6 9.2 12 3 12 3z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="commodity-idx mono">06</span>
+            </div>
+            <h3>Edible oils &amp; cooking staples</h3>
+            <p>Refined sunflower, palm, groundnut, coconut oils, ghee, sugar, and tea sourced for foodservice distributors and general trade.</p>
+            <div class="commodity-card__foot">
+              <span class="commodity-tag">Commercial drums &amp; tins</span>
+              <span class="commodity-arrow" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+            <div class="commodity-card__bar" aria-hidden="true"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- VERIFIED CREDENTIALS & LICENSE SECTION -->
+    <section class="section credentials-section" id="credentials">
+      <div class="container">
+        <div class="section-head reveal" data-reveal="up">
+          <span class="eyebrow">Corporate &amp; compliance details</span>
+          <h2 class="section-title">Verified Dubai commercial registration</h2>
+          <p class="section-sub">
+            Official entity details matching the Government of Dubai Department of Economy and Tourism commercial license. Click any row to copy for bank KYC, invoicing, or supplier onboarding.
+          </p>
+        </div>
+
+        <div class="credentials-layout">
+          <div class="ledger-card reveal" data-reveal="up">
+            <div class="ledger-row">
+              <span class="ledger-key">Company name</span>
+              <span class="ledger-val">DRAVYA DHARA FOOD STUFF TRADING L.L.C</span>
+              <button class="copy-pill" data-copy="DRAVYA DHARA FOOD STUFF TRADING L.L.C">Copy</button>
+            </div>
+            <div class="ledger-row">
+              <span class="ledger-key">Arabic trade name</span>
+              <span class="ledger-val arabic-inline" lang="ar" dir="rtl">درافيا دهارا لتجارة المواد الغذائية ش.ذ.م.م</span>
+              <button class="copy-pill" data-copy="درافيا دهارا لتجارة المواد الغذائية ش.ذ.م.م">Copy</button>
+            </div>
+            <div class="ledger-row">
+              <span class="ledger-key">Commercial license no</span>
+              <span class="ledger-val mono">1660918</span>
+              <button class="copy-pill" data-copy="1660918">Copy</button>
+            </div>
+            <div class="ledger-row">
+              <span class="ledger-key">Commercial register no</span>
+              <span class="ledger-val mono">2943724</span>
+              <button class="copy-pill" data-copy="2943724">Copy</button>
+            </div>
+            <div class="ledger-row">
+              <span class="ledger-key">Licensing authority</span>
+              <span class="ledger-val">Dubai Department of Economy and Tourism (DET)</span>
+              <span class="ledger-tag">LLC</span>
+            </div>
+            <div class="ledger-row">
+              <span class="ledger-key">Issue / Expiry date</span>
+              <span class="ledger-val mono">20/12/2026 — 19/12/2027</span>
+              <span class="ledger-tag ledger-tag--active">Valid</span>
+            </div>
+            <div class="ledger-row">
+              <span class="ledger-key">Registered office</span>
+              <span class="ledger-val">Office No. 903-04, Property of His Excellency Saeed Mohammed Saeed Al Kindi, Naif, Dubai, UAE</span>
+              <button class="copy-pill" data-copy="Office No. 903-04, Property of His Excellency Saeed Mohammed Saeed Al Kindi, Naif, Dubai, UAE">Copy</button>
+            </div>
+            <div class="ledger-row">
+              <span class="ledger-key">P.O. Box</span>
+              <span class="ledger-val mono">118-885</span>
+              <button class="copy-pill" data-copy="118-885">Copy</button>
+            </div>
+          </div>
+
+          <aside class="leadership-panel reveal" data-reveal="right">
+            <div class="leadership-head">
+              <span class="eyebrow">Licensed management</span>
+              <h3>Authorized managers</h3>
+              <p>As recorded on Commercial License #1660918 (Nationality: India).</p>
+            </div>
+
+            <div class="leader-card">
+              <div class="leader-avatar" aria-hidden="true">DP</div>
+              <div class="leader-info">
+                <strong>Devish Kumar Paladugu</strong>
+                <span>Manager · India</span>
+              </div>
+              <span class="leader-role">Licensed</span>
+            </div>
+
+            <div class="leader-card">
+              <div class="leader-avatar leader-avatar--gold" aria-hidden="true">VY</div>
+              <div class="leader-info">
+                <strong>Venu Gopala Yallamilli</strong>
+                <span>Manager · India</span>
+              </div>
+              <span class="leader-role">Licensed</span>
+            </div>
+
+            <div class="verify-note">
+              <svg viewBox="0 0 18 18" fill="none" class="icon-md"><path d="M9 1.8L15 4.4v4.5c0 3.7-2.6 6.8-6 7.8-3.4-1-6-4.1-6-7.8V4.4L9 1.8z" stroke="currentColor" stroke-width="1.4"/><path d="M6.4 9.2l1.8 1.8 3.6-3.6" stroke="var(--accent-gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Full statutory names are recorded on the original DET Commercial License certificate.</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT & TRADE INQUIRY SECTION -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-info reveal" data-reveal="up">
+            <span class="eyebrow">Contact &amp; office</span>
+            <h2 class="section-title">Start a trade conversation</h2>
+            <p class="section-sub">
+              Reach out for commodity availability, quotation requests, container inquiries, or corporate verification documents.
+            </p>
+
+            <div class="contact-cards">
+              <div class="info-tile">
+                <span class="info-icon" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" fill="none"><path d="M10 17.5s6-4.8 6-9.5a6 6 0 1 0-12 0c0 4.7 6 9.5 6 9.5z" stroke="currentColor" stroke-width="1.5"/><circle cx="10" cy="8" r="2" stroke="currentColor" stroke-width="1.5"/></svg>
+                </span>
+                <div>
+                  <span class="info-label">Registered office address</span>
+                  <p class="info-value">
+                    Office No. 903-04, Property of His Excellency Saeed Mohammed Saeed Al Kindi, Naif, Dubai, UAE
+                  </p>
+                  <button class="text-link copy-btn" data-copy="Office No. 903-04, Property of His Excellency Saeed Mohammed Saeed Al Kindi, Naif, Dubai, UAE">Copy full address</button>
+                </div>
+              </div>
+
+              <div class="info-tile">
+                <span class="info-icon" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" fill="none"><rect x="3" y="4.5" width="14" height="11" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M3.5 6l6.5 4.8L16.5 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                </span>
+                <div>
+                  <span class="info-label">Official email</span>
+                  <p class="info-value mono">
+                    <a href="mailto:info@dravyadhara.com">info@dravyadhara.com</a><br />
+                    <a href="mailto:sales@dravyadhara.com">sales@dravyadhara.com</a>
+                  </p>
+                </div>
+              </div>
+
+              <div class="info-tile">
+                <span class="info-icon" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" fill="none"><path d="M4 4h12v12H4z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M7.5 8h5M7.5 11.5h3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                </span>
+                <div>
+                  <span class="info-label">Postal &amp; license reference</span>
+                  <p class="info-value mono">P.O. Box: 118-885 &nbsp;·&nbsp; DET #1660918</p>
+                  <button class="text-link copy-btn" data-copy="P.O. Box: 118-885, Dubai, UAE">Copy P.O. Box</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="inquiry-panel reveal" data-reveal="right">
+            <form id="inquiryForm" novalidate>
+              <div class="form-head">
+                <h3>Trade inquiry</h3>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="fullName">Full name</label>
+                  <input id="fullName" name="fullName" type="text" placeholder="Your name" required />
+                </div>
+                <div class="field">
+                  <label for="companyName">Company</label>
+                  <input id="companyName" name="companyName" type="text" placeholder="Company or trading house" />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="email">Work email</label>
+                  <input id="email" name="email" type="email" placeholder="you@company.com" required />
+                </div>
+                <div class="field">
+                  <label for="category">Commodity category</label>
+                  <select id="category" name="category">
+                    <option value="Basmati & specialty rice">Basmati &amp; specialty rice</option>
+                    <option value="Whole spices & aromatics">Whole spices &amp; aromatics</option>
+                    <option value="Pulses, lentils & beans">Pulses, lentils &amp; beans</option>
+                    <option value="Dry fruits, dates & nuts">Dry fruits, dates &amp; nuts</option>
+                    <option value="Flours, grains & cereals">Flours, grains &amp; cereals</option>
+                    <option value="Edible oils & cooking staples">Edible oils &amp; cooking staples</option>
+                    <option value="General / Partnership inquiry">General / Partnership inquiry</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="message">Inquiry details</label>
+                <textarea id="message" name="message" rows="4" placeholder="Share product specification, estimated volume, packaging preference, or destination port..." required></textarea>
+              </div>
+
+              <p class="form-error" id="formError" role="alert"></p>
+
+              <button class="btn btn-primary btn-lg btn-block magnetic anim-anticipation anim-squash" type="submit" id="submitBtn" data-magnetic="0.18">
+                <span>Prepare trade inquiry</span>
+                <svg viewBox="0 0 18 18" fill="none" class="icon-md"><path d="M3 9l12-6-4 12-2.5-4.5L3 9z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              </button>
+              <p class="form-disclaimer">
+                Submitting validates your brief and opens a pre-filled email draft to <span class="mono">sales@dravyadhara.com</span>.
+              </p>
+            </form>
+
+            <!-- Success Receipt State -->
+            <div class="form-success" id="formSuccess" hidden>
+              <div class="success-icon" aria-hidden="true">
+                <svg viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="12" stroke="#1D3B2F" stroke-width="1.6"/><path d="M8.5 14.5l3.5 3.5 7.5-7.5" stroke="#B87A1E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <h3>Inquiry ready</h3>
+              <p id="successSummary"></p>
+              <div class="success-actions">
+                <a id="mailtoLaunch" href="mailto:sales@dravyadhara.com" class="btn btn-primary anim-squash">Open in email app</a>
+                <button id="resetFormBtn" type="button" class="btn btn-ghost anim-squash">New inquiry</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-lockup">
+            <strong>DRAVYA DHARA FOOD STUFF TRADING L.L.C</strong>
+            <span class="arabic-footer" lang="ar" dir="rtl">درافيا دهارا لتجارة المواد الغذائية ش.ذ.م.م</span>
+          </div>
+          <p>
+            Office No. 903-04, Property of His Excellency Saeed Mohammed Saeed Al Kindi, Naif, Dubai, UAE · P.O. Box: 118-885
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigate</h4>
+          <a href="#about">About</a>
+          <a href="#commodities">Commodities</a>
+          <a href="#credentials">License &amp; verify</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Registration</h4>
+          <span class="mono">DET License: 1660918</span>
+          <span class="mono">Register No: 2943724</span>
+          <span class="mono">Valid thru: 19/12/2027</span>
+          <span class="mono">Domain: dravyadhara.com</span>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="yearSpan">2026</span> Dravya Dhara Food Stuff Trading L.L.C. All rights reserved.</span>
+        <a href="#top" class="back-top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification (Appeal) -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
 </html>
