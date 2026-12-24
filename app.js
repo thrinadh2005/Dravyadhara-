@@ -1,6 +1,6 @@
 /* =====================================================================
-   Dravya Dhara Food Stuff Trading L.L.C — 12 Dev Animations Engine
-   Implements Disney's 12 Principles of Animation as tactile web mechanics
+   Dravya Dhara Food Stuff Trading L.L.C — Dubai, UAE
+   Smooth motion, responsive navigation, filtering, and trade inquiry
    ===================================================================== */
 
 (() => {
@@ -53,22 +53,34 @@
   if (yearSpan) yearSpan.textContent = String(new Date().getFullYear());
 
   // ------------------------------------------------------------------
-  // 3. Mobile Navigation Drawer
+  // 3. Mobile Navigation Drawer (Backdrop + Escape + Scroll Lock)
   // ------------------------------------------------------------------
   const menuToggle = document.getElementById("menuToggle");
   const siteNav = document.getElementById("siteNav");
+  const navBackdrop = document.getElementById("navBackdrop");
+  const setMenuOpen = (open) => {
+    if (!menuToggle || !siteNav) return;
+    siteNav.classList.toggle("is-open", open);
+    menuToggle.classList.toggle("is-open", open);
+    if (navBackdrop) navBackdrop.classList.toggle("is-open", open);
+    menuToggle.setAttribute("aria-expanded", String(open));
+    document.body.style.overflow = open ? "hidden" : "";
+  };
   if (menuToggle && siteNav) {
     menuToggle.addEventListener("click", () => {
-      const open = siteNav.classList.toggle("is-open");
-      menuToggle.classList.toggle("is-open", open);
-      menuToggle.setAttribute("aria-expanded", String(open));
+      setMenuOpen(!siteNav.classList.contains("is-open"));
     });
+    if (navBackdrop) {
+      navBackdrop.addEventListener("click", () => setMenuOpen(false));
+    }
     siteNav.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", () => {
-        siteNav.classList.remove("is-open");
-        menuToggle.classList.remove("is-open");
-        menuToggle.setAttribute("aria-expanded", "false");
-      });
+      link.addEventListener("click", () => setMenuOpen(false));
+    });
+    window.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && siteNav.classList.contains("is-open")) setMenuOpen(false);
+    });
+    window.addEventListener("resize", () => {
+      if (window.innerWidth > 760 && siteNav.classList.contains("is-open")) setMenuOpen(false);
     });
   }
 
@@ -81,6 +93,19 @@
   const routeCard = document.getElementById("routeCard");
   const routeActivePath = document.getElementById("routeActivePath");
   const routeCargo = document.getElementById("routeCargo");
+  const backTopFab = document.getElementById("backTopFab");
+  const backTopProgress = document.getElementById("backTopProgress");
+
+  const ringCirc = 2 * Math.PI * 19;
+  if (backTopProgress) {
+    backTopProgress.style.strokeDasharray = `${ringCirc}`;
+    backTopProgress.style.strokeDashoffset = `${ringCirc}`;
+  }
+  if (backTopFab) {
+    backTopFab.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: reducedMotion ? "auto" : "smooth" });
+    });
+  }
 
   let routeLen = 0;
   if (routeActivePath && typeof routeActivePath.getTotalLength === "function") {
@@ -100,6 +125,12 @@
     }
     if (siteHeader) {
       siteHeader.classList.toggle("is-scrolled", y > 24);
+    }
+    if (backTopFab) {
+      backTopFab.classList.toggle("is-visible", y > 380);
+    }
+    if (backTopProgress) {
+      backTopProgress.style.strokeDashoffset = `${ringCirc * (1 - pct)}`;
     }
     if (heroBgImg && !reducedMotion && y < window.innerHeight * 1.2) {
       heroBgImg.style.transform = `scale(${1.04 + pct * 0.08}) translateY(${y * 0.1}px)`;
@@ -328,10 +359,11 @@
 
   const moveIndicator = (btn) => {
     if (!filterIndicator || !btn) return;
-    const parentRect = btn.parentElement.getBoundingClientRect();
+    const parent = btn.parentElement;
+    const parentRect = parent.getBoundingClientRect();
     const rect = btn.getBoundingClientRect();
     filterIndicator.style.width = `${rect.width}px`;
-    filterIndicator.style.transform = `translateX(${rect.left - parentRect.left - 5}px)`;
+    filterIndicator.style.transform = `translateX(${rect.left - parentRect.left + parent.scrollLeft - 5}px)`;
   };
 
   const activeBtn = document.querySelector(".filter-btn.is-active");
@@ -349,6 +381,9 @@
       btn.classList.add("is-active");
       btn.setAttribute("aria-selected", "true");
       moveIndicator(btn);
+      if (btn.scrollIntoView) {
+        btn.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+      }
 
       const filter = btn.dataset.filter;
       let delay = 0;
@@ -389,7 +424,6 @@
       const value = btn.getAttribute("data-copy") || "";
       try {
         await navigator.clipboard.writeText(value);
-        showToast(`Copied: ${value.length > 38 ? value.slice(0, 38) + "…" : value}`);
       } catch {
         const ta = document.createElement("textarea");
         ta.value = value;
@@ -397,7 +431,23 @@
         ta.select();
         document.execCommand("copy");
         ta.remove();
-        showToast("Copied to clipboard");
+      }
+      const shortVal = value.split("\n")[0];
+      showToast(`Copied: ${shortVal.length > 36 ? shortVal.slice(0, 36) + "…" : shortVal}`);
+
+      // Brief tactile "Copied" button feedback
+      const labelSpan = btn.querySelector("span");
+      const targetEl = labelSpan || (btn.classList.contains("copy-pill") ? btn : null);
+      if (targetEl && !btn.dataset.copyBusy) {
+        btn.dataset.copyBusy = "1";
+        const prev = targetEl.textContent;
+        targetEl.textContent = "Copied";
+        btn.classList.add("is-copied");
+        setTimeout(() => {
+          targetEl.textContent = prev;
+          btn.classList.remove("is-copied");
+          delete btn.dataset.copyBusy;
+        }, 1400);
       }
     });
   });

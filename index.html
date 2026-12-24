@@ -62,6 +62,7 @@
         <a href="#commodities" class="nav-link">Commodities</a>
         <a href="#credentials" class="nav-link">License</a>
         <a href="#contact" class="nav-link">Contact</a>
+        <a href="#contact" class="btn btn-primary nav-drawer-cta">Trade inquiry</a>
       </nav>
 
       <div class="header-actions">
@@ -80,6 +81,7 @@
       </div>
     </div>
   </header>
+  <div class="nav-backdrop" id="navBackdrop" aria-hidden="true"></div>
 
   <main id="top">
     <!-- HERO SECTION -->
@@ -395,7 +397,7 @@
         </div>
 
         <!-- Staging Card Grid -->
-        <div class="commodity-grid" id="commodityGrid">
+        <div class="commodity-grid reveal-stagger" id="commodityGrid">
           <article class="commodity-card" data-category="grains">
             <div class="commodity-card__top">
               <span class="commodity-icon" aria-hidden="true">
@@ -520,6 +522,17 @@
 
         <div class="credentials-layout">
           <div class="ledger-card reveal" data-reveal="up">
+            <div class="ledger-toolbar">
+              <span class="ledger-toolbar__label">License record summary</span>
+              <button
+                class="copy-all-btn anim-squash"
+                type="button"
+                data-copy="DRAVYA DHARA FOOD STUFF TRADING L.L.C&#10;License No.: 1660918 | Register No.: 2943724&#10;Valid: 20/12/2026 - 19/12/2027&#10;Address: Office No. 903-04, Property of His Excellency Saeed Mohammed Saeed Al Kindi, Naif, Dubai, UAE&#10;P.O. Box: 118-885&#10;Email: trade@dravyadhara.com&#10;Website: https://dravyadhara.com"
+              >
+                <svg viewBox="0 0 16 16" fill="none" class="icon-xs"><rect x="5.5" y="5.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.3"/><path d="M10.5 5.5V4a1.5 1.5 0 0 0-1.5-1.5H4A1.5 1.5 0 0 0 2.5 4v5A1.5 1.5 0 0 0 4 10.5h1.5" stroke="currentColor" stroke-width="1.3"/></svg>
+                <span>Copy full profile</span>
+              </button>
+            </div>
             <div class="ledger-row">
               <span class="ledger-key">Company name</span>
               <span class="ledger-val">DRAVYA DHARA FOOD STUFF TRADING L.L.C</span>
@@ -607,7 +620,7 @@
               Reach out for commodity availability, quotation requests, container inquiries, or corporate verification documents.
             </p>
 
-            <div class="contact-cards">
+            <div class="contact-cards reveal-stagger">
               <div class="info-tile">
                 <span class="info-icon" aria-hidden="true">
                   <svg viewBox="0 0 20 20" fill="none"><path d="M10 17.5s6-4.8 6-9.5a6 6 0 1 0-12 0c0 4.7 6 9.5 6 9.5z" stroke="currentColor" stroke-width="1.5"/><circle cx="10" cy="8" r="2" stroke="currentColor" stroke-width="1.5"/></svg>
@@ -702,7 +715,10 @@
             <!-- Success Receipt State -->
             <div class="form-success" id="formSuccess" hidden>
               <div class="success-icon" aria-hidden="true">
-                <svg viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="12" stroke="#1D3B2F" stroke-width="1.6"/><path d="M8.5 14.5l3.5 3.5 7.5-7.5" stroke="#B87A1E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <svg viewBox="0 0 36 36" fill="none">
+                  <circle class="success-circle" cx="18" cy="18" r="15" stroke="#1D3B2F" stroke-width="2" />
+                  <path class="success-check" d="M11.5 18.5l4.4 4.4 8.8-9.2" stroke="#B87A1E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
               </div>
               <h3>Inquiry ready</h3>
               <p id="successSummary"></p>
@@ -756,7 +772,38 @@
     </div>
   </footer>
 
-  <!-- Toast Notification (Appeal) -->
+  <!-- Floating Back-to-Top Button with Progress Ring -->
+  <button class="back-top-fab" id="backTopFab" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 44 44" class="back-top-fab__ring" aria-hidden="true">
+      <circle cx="22" cy="22" r="19" fill="none" stroke="rgba(29,59,47,0.14)" stroke-width="2.5" />
+      <circle id="backTopProgress" cx="22" cy="22" r="19" fill="none" stroke="#B87A1E" stroke-width="2.5" stroke-linecap="round" />
+    </svg>
+    <svg viewBox="0 0 18 18" fill="none" class="back-top-fab__arrow" aria-hidden="true">
+      <path d="M9 14V4M4.5 8.5L9 4l4.5 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+  </button>
+
+  <!-- Mobile Quick-Action Bottom Dock -->
+  <nav class="mobile-dock" aria-label="Quick contact actions">
+    <a href="mailto:trade@dravyadhara.com" class="mobile-dock__btn">
+      <svg viewBox="0 0 20 20" fill="none" class="icon-md"><rect x="3" y="4.5" width="14" height="11" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M3.5 6l6.5 4.8L16.5 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      <span>Email</span>
+    </a>
+    <button
+      type="button"
+      class="mobile-dock__btn"
+      data-copy="Office No. 903-04, Property of His Excellency Saeed Mohammed Saeed Al Kindi, Naif, Dubai, UAE · P.O. Box: 118-885"
+    >
+      <svg viewBox="0 0 20 20" fill="none" class="icon-md"><path d="M10 17.5s6-4.8 6-9.5a6 6 0 1 0-12 0c0 4.7 6 9.5 6 9.5z" stroke="currentColor" stroke-width="1.5"/><circle cx="10" cy="8" r="2" stroke="currentColor" stroke-width="1.5"/></svg>
+      <span>Address</span>
+    </button>
+    <a href="#contact" class="mobile-dock__btn mobile-dock__btn--primary">
+      <svg viewBox="0 0 20 20" fill="none" class="icon-md"><path d="M3.5 10l13-6.5L12 16.5 9.5 11 3.5 10z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+      <span>Inquire</span>
+    </a>
+  </nav>
+
+  <!-- Toast Notification -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="app.js"></script>
